@@ -1,10 +1,5 @@
-# Herramientas OSINT de antenas móviles y seguridad móvil
+## Herramientas OSINT de antenas móviles y seguridad móvil
 
-Análisis de 17 herramientas, servicios y fuentes: qué son, si funcionan y cuánto cuesta ponerlas en marcha.
-
-**Fecha de revisión:** 22 de diciembre de 2026.
-
-> **Alcance de la revisión.** Es un análisis documental: no se ha ejecutado ninguna herramienta. Los comandos proceden de la documentación de cada proyecto o de su uso habitual, así que conviene probarlos antes de darlos por buenos. La columna «Contraste» indica qué se ha vuelto a consultar en esta revisión.
 
 ## Índice
 
@@ -16,11 +11,10 @@ Análisis de 17 herramientas, servicios y fuentes: qué son, si funcionan y cuá
 6. [Aviso legal](#6-aviso-legal)
 7. [Fuentes](#7-fuentes)
 
-**Estado:** «Funcional» indica que el proyecto o servicio sigue activo; «Limitado», que funciona con restricciones importantes. Se han excluido las herramientas discontinuadas o sin mantenimiento.
 
 ---
 
-## 1. Conceptos básicos
+### 1. Conceptos básicos
 
 ### 1.1 Cómo se identifica una celda
 
@@ -72,7 +66,7 @@ flowchart TD
 
 ---
 
-## Resumen general
+### Resumen
 
 ### Antenas y cartografía
 
@@ -112,7 +106,7 @@ flowchart TD
 
 ---
 
-## 2. Antenas y cartografía celular
+### 2. Antenas y cartografía celular
 
 ### 2.1 OpenCelliD
 
@@ -241,7 +235,7 @@ GSMA es la asociación de operadores. Lo aprovechable para desarrollo es **CAMAR
 
 ---
 
-## 3. Seguridad y detección móvil
+### 3. Seguridad y detección móvil
 
 ### 3.1 Android Security (funciones integradas)
 
@@ -425,7 +419,7 @@ flowchart TD
 
 ---
 
-## 5. Uso desde España
+### 5. Uso desde España
 
 - **MCC:** 214.
 - **Infoantenas**, del ministerio competente en telecomunicaciones (no estaba en la lista original): <https://geoportal.minetur.gob.es/VCTEL/vcne.do>. Muestra estaciones de telefonía móvil, operadores, bandas y niveles de exposición. Es consulta en mapa; no se ha localizado una API oficial de descarga.
@@ -433,7 +427,7 @@ flowchart TD
 
 ---
 
-## 6. Aviso legal
+### 6. Aviso legal
 
 Consultar registros públicos es distinto de interceptar comunicaciones. Analiza solo dispositivos y aplicaciones propios o con autorización expresa, y no emitas en bandas móviles sin licencia.
 
@@ -456,5 +450,11 @@ Consultar registros públicos es distinto de interceptar comunicaciones. Analiza
 - [iVerify Basic](https://iverify.io/blog/spyware-doesn-t-take-holidays)
 - [iVerify y Trail of Bits (SecurityWeek)](https://www.securityweek.com/trail-of-bits-spinout-iverify-tackles-mercenary-spyware-threat/amp/)
 - [MVT en PyPI](https://pypi.org/project/mvt)
+
+
+
+#
+http://www.hackingyseguridad.com/ 
+#
 - [MVT: metodología Android](https://docs.mvt.re/en/stable/android/methodology/)
 - [Infoantenas (bandaancha.eu)](https://bandaancha.eu/articulos/como-saber-mapa-oficial-infoantenas-10174)
